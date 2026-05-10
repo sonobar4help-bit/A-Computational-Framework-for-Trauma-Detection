@@ -1,7 +1,4 @@
-This script evaluates a fine-tuned transformer model on the trauma
-categorization task (Non-Trauma, Psychological, Childhood, Sexual).
-It reproduces the metrics reported in Table 2 of the paper.
-"""
+
 
 import argparse
 import pandas as pd
@@ -83,12 +80,3 @@ if __name__ == "__main__":
     main()
 
 
-### 3. requirements.txt
-
-txt
-transformers>=4.0.0
-torch
-pandas
-scikit-learn
-seaborn
-matplotlib
